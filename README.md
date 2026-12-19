@@ -17,10 +17,10 @@ This project predicts used vehicle prices and analyzes which features most stron
 - **Linear Regression (OLS)** – baseline interpretability  
 - **Ridge Regression (L2)** – stabilizes coefficients and handles multicollinearity  
 
-All analysis is performed in the notebook:
+All analysis is performed in the [vehicle valuation notebook](Code/prompt_II.ipynb):
 
 ```text
-Prompt II/vehicle_price_analysis.ipynb
+Code/prompt_II.ipynb
 ```
 
 The dataset includes:
@@ -123,14 +123,14 @@ Exported versions of this plot can be saved to the `visuals/` directory as PNG f
 A suggested structure for this project:
 
 ```text
-vehicle-price-prediction/
+Vehicle_Valuation/
 │
 ├── README.md
 ├── requirements.txt
 |
 │
 ├── Code/
-│   └── PromptII.ipynb
+│   └── prompt_II.ipynb
 │
 ├── data/
 │   └── vehicles.csv          
@@ -149,8 +149,8 @@ vehicle-price-prediction/
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/vehicle-price-prediction.git
-cd vehicle-price-prediction
+git clone https://github.com/mUNKingAdrian/Vehicle_Valuation.git
+cd Vehicle_Valuation
 pip install -r requirements.txt
 ```
 
@@ -167,7 +167,7 @@ pip install -r requirements.txt
 2. Open the notebook:
 
    ```text
-   Prompt II.ipynb
+   Code/prompt_II.ipynb
    ```
 
 3. Run all cells to:
